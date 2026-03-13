@@ -1,0 +1,38 @@
+.container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    padding: 20px;
+    height: 870px;
+    gap: 6px;
+}
+.box1 {
+    background-color: blue;
+    width: 50%;
+    height: 870px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.box2 {
+    background-color: orange;
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 870px;
+}
+.text {
+    color: white;
+    font-size: 50px;
+}
+
+@media (max-width:720px) {
+    .container {
+        flex-direction: column;
+        width: 720px;
+        height: 500px;
+    }
+}
+
